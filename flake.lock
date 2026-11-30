@@ -408,11 +408,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795308156,
-        "narHash": "sha256-rYQAUgmT/6gv76qtoLCcIFho3XkRr7RNBQcg3iYGkqY=",
+        "lastModified": 1795912984,
+        "narHash": "sha256-jMfaa+R7jmVKpDZZYjrGjy56s48XrgpnRDELvRjTPr4=",
         "owner": "lilyinstarlight",
         "repo": "zmk-nix",
-        "rev": "10ff94d448165c6188e4a9f620a9dc543ed7feaf",
+        "rev": "fe13b6a4dd95c452894df4ced1290a1d1ffa33c0",
         "type": "github"
       },
       "original": {
