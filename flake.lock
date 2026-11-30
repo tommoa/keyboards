@@ -230,11 +230,11 @@
     "qmk-firmware-source": {
       "flake": false,
       "locked": {
-        "lastModified": 1795004668,
-        "narHash": "sha256-1GGnrQEGZ9cw8yZMl6aw13fmn28t68Q8cpV0luL07Wo=",
+        "lastModified": 1795727680,
+        "narHash": "sha256-pqQL3Zm3MAAyX+E+Gjo1YbO5OZZPZW+e+qWS5r/ZhVY=",
         "ref": "refs/heads/master",
-        "rev": "80973aa0b5413e9a5bbbf9293507f39e870f9aa3",
-        "revCount": 29695,
+        "rev": "261e936c14c7b732a2fd6c9bd2a5ac4f405a987f",
+        "revCount": 29696,
         "submodules": true,
         "type": "git",
         "url": "https://github.com/qmk/qmk_firmware"
