@@ -130,7 +130,7 @@
           ];
           board = "preonic//zmk";
           config = "preonic/config";
-          zephyrDepsHash = "sha256-9lG6PYOk06zRdVpPMMVftb4+jCdhDRFbXpiMrV6i5ls=";
+          zephyrDepsHash = "sha256-9PSg0/+XBlTk+wFyi6B9r7zHp3un0jnFyvyfrXwj9JU=";
           # The Preonic rev3 Drop uses STM32 DFU, not UF2 bootloader,
           # so the build produces .bin/.hex instead of .uf2.
           installPhase = ''
